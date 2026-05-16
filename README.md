@@ -32,24 +32,5 @@ A complete end-to-end analytics project simulating a real university Advancement
 5. **Donor Segmentation** — RFM-style Champion / Loyal / At Risk / Lapsed segments
 6. **Power BI Export** — Clean fact and dimension tables ready for dashboard
 
-## Setup
 
-```bash
-pip install pandas numpy matplotlib seaborn jupyter
 
-# Generate datasets
-python generate_data.py
-
-# Open notebook
-jupyter notebook Advancement_Analytics.ipynb
-```
-
-## Power BI Dashboard
-
-Import all `powerbi_*.csv` files into Power BI Desktop and build:
-- KPI cards: Total Donors, Total Cash, Conversion Rate, Avg Gift
-- Line chart: Retention Rate by Fiscal Year
-- Stacked bar: Retained vs Lapsed
-- Bar chart: Campaign Conversion Rates
-- Donut: Donor Segments
-- Matrix: Faculty × Prospect Rating heatmap
